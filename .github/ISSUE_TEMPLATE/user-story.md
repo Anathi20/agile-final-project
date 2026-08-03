@@ -1,32 +1,27 @@
 ---
 name: User Story
-about: Describe this issue template's purpose here.
-title: "[USER STORY]"
-labels: ''
-assignees: ''
-
----
-
----
-name: User Story
 about: Create a user story
-title: ""
+title: "[USER STORY]"
 labels: ""
 assignees: ""
+
 ---
 
-**As a** [role]
-**I need** [function]
-**So that** [benefit]
+**As a** customer
+
+**I need** the ability to create a product
+
+**So that** new products can be added to the catalog
 
 ### Details and Assumptions
 
-* [document what you know]
+* Products are stored in the product catalog.
+* Each product has a unique identifier.
 
 ### Acceptance Criteria
 
 ```gherkin
-Given ...
-When ...
-Then ...
+Given the product catalog is available
+When I submit valid product details
+Then the new product should be added to the catalog successfully
 ```
